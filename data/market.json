@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "baselineAsOf": "2026-07-16",
-  "lastCheckedAt": "2026-10-11T22:50:06.902Z",
-  "lastChangedAt": "2026-10-11T18:46:43.381Z",
+  "lastCheckedAt": "2026-11-01T23:53:44.152Z",
+  "lastChangedAt": "2026-11-01T23:53:44.152Z",
   "scheduler": {
     "enabled": true,
     "cadence": "hourly",
     "status": "active",
-    "watchlistCursor": 32,
+    "watchlistCursor": 36,
     "lastReview": {
-      "attemptedAt": "2026-10-11T22:50:06.902Z",
+      "attemptedAt": "2026-11-01T23:53:44.152Z",
       "companies": [
-        "芯德半导体",
-        "华进半导体",
-        "英韧科技",
-        "得一微"
+        "忆芯科技",
+        "忆恒创源",
+        "记忆科技",
+        "嘉合劲威"
       ],
       "unreadableCompanySites": [
-        "华进半导体"
+        "忆恒创源"
       ]
     }
   },
@@ -337,6 +337,17 @@
       "publishedAt": "2026-08-17",
       "checkedAt": "2026-10-11T18:46:43.381Z",
       "status": "verified"
+    },
+    {
+      "id": "trendforce-ddr5-20261029",
+      "name": {
+        "en": "TrendForce · AI inference and DDR5 demand",
+        "zh": "TrendForce · AI 推理与 DDR5 需求"
+      },
+      "url": "https://www.trendforce.com/presscenter/news/20261029-13284.html",
+      "publishedAt": "2026-10-29",
+      "checkedAt": "2026-11-01T23:53:44.152Z",
+      "status": "verified"
     }
   ],
   "metrics": [
@@ -438,6 +449,19 @@
     }
   ],
   "news": [
+    {
+      "id": "trendforce-ddr5-20261029",
+      "date": "2026-10-29",
+      "title": {
+        "en": "TrendForce links AI inference growth to rising DDR5 demand",
+        "zh": "TrendForce：AI 推理增长带动 DDR5 需求"
+      },
+      "summary": {
+        "en": "TrendForce reports that expanding AI inference and agent workloads are increasing CPU and accompanying DDR5 demand. It forecasts high-end multilayer ceramic capacitor shortages through the first half of 2027; this is an outlook, not a reported result.",
+        "zh": "TrendForce 指出，AI 推理与智能体工作负载扩张正带动 CPU 及配套 DDR5 需求。其预计高端多层陶瓷电容器供应短缺将持续至 2027 年上半年；该判断属于预测，而非已实现结果。"
+      },
+      "sourceId": "trendforce-ddr5-20261029"
+    },
     {
       "id": "honor-middle-east-20261008",
       "date": "2026-10-08",
