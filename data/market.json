@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "baselineAsOf": "2026-07-16",
-  "lastCheckedAt": "2026-11-01T23:53:44.152Z",
-  "lastChangedAt": "2026-11-01T23:53:44.152Z",
+  "lastCheckedAt": "2026-11-22T23:49:40.138Z",
+  "lastChangedAt": "2026-11-22T23:49:40.138Z",
   "scheduler": {
     "enabled": true,
     "cadence": "hourly",
     "status": "active",
-    "watchlistCursor": 36,
+    "watchlistCursor": 40,
     "lastReview": {
-      "attemptedAt": "2026-11-01T23:53:44.152Z",
+      "attemptedAt": "2026-11-22T23:49:40.138Z",
       "companies": [
-        "忆芯科技",
-        "忆恒创源",
-        "记忆科技",
-        "嘉合劲威"
+        "金胜维",
+        "字节跳动",
+        "阿里云",
+        "荣耀终端"
       ],
       "unreadableCompanySites": [
-        "忆恒创源"
+        "字节跳动"
       ]
     }
   },
@@ -348,6 +348,17 @@
       "publishedAt": "2026-10-29",
       "checkedAt": "2026-11-01T23:53:44.152Z",
       "status": "verified"
+    },
+    {
+      "id": "trendforce-nand-20261119",
+      "name": {
+        "en": "TrendForce · November NAND outlook",
+        "zh": "TrendForce · 11 月 NAND 展望"
+      },
+      "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+      "publishedAt": "2026-11-19",
+      "checkedAt": "2026-11-22T23:49:40.138Z",
+      "status": "verified"
     }
   ],
   "metrics": [
@@ -449,6 +460,19 @@
     }
   ],
   "news": [
+    {
+      "id": "trendforce-nand-20261119",
+      "date": "2026-11-19",
+      "title": {
+        "en": "TrendForce revises NAND outlook and forecasts 2027 price declines",
+        "zh": "TrendForce 下调 NAND 展望并预计 2027 年价格回落"
+      },
+      "summary": {
+        "en": "TrendForce revised its 4Q26 NAND contract-price growth forecast to 8–13% QoQ and forecasts a 0–5% QoQ decline in 1Q27. These forecasts reflect weaker Chinese cloud-service-provider orders and expected supply growth; earlier forecasts retain their original publication context.",
+        "zh": "TrendForce 将 2026 年第四季 NAND 合约价环比涨幅预测下调至 8–13%，并预计 2027 年第一季环比下降 0–5%。这些预测反映中国云服务商订单减弱及预期供应增长；既有预测保留原始发布背景。"
+      },
+      "sourceId": "trendforce-nand-20261119"
+    },
     {
       "id": "trendforce-ddr5-20261029",
       "date": "2026-10-29",
